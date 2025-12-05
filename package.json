@@ -1,0 +1,63 @@
+{
+  "name": "@obinexuscomputing/chroma",
+  "version": "0.1.0",
+  "description": "A comprehensive image compression library using Huffman encoding",
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.js",
+  "browser": "dist/umd/chroma.min.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c config/rollup.config.js",
+    "test": "jest --config config/jest.config.js",
+    "lint": "eslint src --config config/eslint.config.js",
+    "clean": "rimraf dist",
+    "dev": "rollup -c config/rollup.config.js -w",
+    "prepare": "npm run build",
+    "example": "ts-node src/examples/SimpleCompression.ts"
+  },
+  "keywords": [
+    "typescript",
+    "rollup",
+    "avl-tree",
+    "huffman-encoding",
+    "image-compression",
+    "lossy-compression",
+    "lossless-compression"
+  ],
+  "author": "OBINexus Computing",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/obinexuscomputing/chroma.git"
+  },
+  "bugs": {
+    "url": "https://github.com/obinexuscomputing/chroma/issues"
+  },
+  "homepage": "https://github.com/obinexuscomputing/chroma#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^22.0.0",
+    "@rollup/plugin-node-resolve": "^13.3.0",
+    "@rollup/plugin-terser": "^0.4.0",
+    "@rollup/plugin-typescript": "^8.3.2",
+    "@types/jest": "^28.1.1",
+    "@types/node": "^18.0.0",
+    "@typescript-eslint/eslint-plugin": "^5.28.0",
+    "@typescript-eslint/parser": "^5.28.0",
+    "eslint": "^8.17.0",
+    "jest": "^28.1.1",
+    "rimraf": "^3.0.2",
+    "rollup": "^2.75.6",
+    "rollup-plugin-dts": "^4.2.2",
+    "rollup-plugin-terser": "^7.0.2",
+    "ts-jest": "^28.0.5",
+    "ts-node": "^10.8.1",
+    "tslib": "^2.4.0",
+    "typescript": "^4.7.3"
+  }
+}
